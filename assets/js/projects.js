@@ -6,7 +6,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "LiDAR point-cloud processing for coastal terrain representation and LoD2 3D building models.",
     "location": "North Jakarta, Indonesia",
     "year": "2024–2025",
-    "image": "assets/images/lidar-lod2.webp",
+    "images": [
+  "assets/images/project-lidar.webp",
+  "assets/images/DTM_Pesisir_Jakut.jpg"
+],
     "overview": "Processed LiDAR point-cloud data to generate a coastal Digital Terrain Model (DTM) and LoD2 3D building models for selected priority areas. The work supports detailed representation of terrain and built-up structures in a low-lying coastal environment.",
     "scope": [
       "DTM coverage: North Jakarta coastal corridor.",
@@ -40,7 +43,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "A nationwide relative poverty assessment using multiple geospatial proxy indicators.",
     "location": "Indonesia",
     "year": "2024",
-    "image": "assets/images/rspi-indonesia.webp",
+    "images": [
+  "assets/images/projects/rspi-01.png",
+  "assets/images/projects/rspi-02.jpeg"
+],
     "overview": "Developed a nationwide geospatial-based relative poverty assessment by integrating building density, nighttime light intensity, built-up index, and distance to residential buildings. Multi-source spatial indicators were processed, normalized, and combined using a weighted linear combination approach to identify spatial variations in relative poverty across Indonesia.",
     "scope": [
       "Nationwide coverage across Indonesia."
@@ -77,7 +83,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "Preparation and thematic visualization of natural hazard datasets across Indonesia.",
     "location": "Indonesia",
     "year": "2024–2025",
-    "image": "assets/images/natural-hazards.webp",
+   "images": [
+  "assets/images/projects/hazard-01.jpg",
+  "assets/images/projects/hazard-02.jpg"
+],
     "overview": "Prepared and visualized thematic datasets representing natural hazard conditions across Indonesia. The work brings multiple hazard layers into a consistent mapping presentation for geographic comparison and communication.",
     "scope": [
       "National-scale thematic mapping."
@@ -107,7 +116,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "A village-level historical flood inventory organized into fluvial and coastal flood potential layers.",
     "location": "Indonesia",
     "year": "2024–2025",
-    "image": "assets/images/historical-flood.webp",
+    "images": [
+  "assets/images/projects/flood-01.jpg",
+  "assets/images/projects/flood-02.jpg"
+],
     "overview": "Compiled historical village-level flood occurrence records to identify areas repeatedly or newly affected by fluvial and coastal flooding. The resulting layers provide a spatial inventory for subsequent overlay and risk analysis.",
     "scope": [
       "Nationwide coverage across Indonesia.",
@@ -140,7 +152,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "Remote sensing-assisted identification of potential mining areas using spectral indices and visual review.",
     "location": "Indonesia",
     "year": "2024",
-    "image": "assets/images/illegal-mining.webp",
+    "images": [
+  "assets/images/projects/mining-01.jpg",
+  "assets/images/projects/mining-02.jpg"
+],
     "overview": "Used remote sensing indicators and visual interpretation to identify areas with potential mining activity. The workflow combines spectral indices with manual digitization and review using high-resolution imagery.",
     "scope": [
       "National and regional mapping outputs, depending on the map layout."
@@ -172,7 +187,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "Visual interpretation and spatial classification of oil palm plantation areas in West Kalimantan.",
     "location": "West Kalimantan, Indonesia",
     "year": "2024",
-    "image": "assets/images/illegal-palm.webp",
+    "images": [
+  "assets/images/projects/palm-01.jpg",
+  "assets/images/projects/palm-02.jpg"
+],
     "overview": "Interpreted Sentinel-2 imagery to identify and classify oil palm plantation patterns in relation to concession boundaries and forest-function areas. The analysis combines visual interpretation, spectral indices, and spatial overlay.",
     "scope": [
       "West Kalimantan (Kalimantan Barat)."
@@ -207,7 +225,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "Integrated 3D surface and subsurface modelling, tidal flood assessment, and an interactive dashboard.",
     "location": "Marunda, JIS and surrounding area, Muara Angke, and Muara Baru · North Jakarta",
     "year": "2024",
-    "image": "assets/images/capstone-dashboard.webp",
+    "images": [
+  "assets/images/projects/capstone-1.jpeg",
+  "assets/images/projects/capstone-2.jpeg"
+],
     "overview": "A five-member capstone project integrating surface and subsurface information with coastal flood modelling to examine exposure in four North Jakarta coastal areas. The project also developed an interactive dashboard to communicate spatial information and scenario results.",
     "scope": [
       "Four North Jakarta coastal areas: Marunda, JIS and surrounding area, Muara Angke, and Muara Baru.",
@@ -246,7 +267,10 @@ window.PORTFOLIO_PROJECTS = [
     "short": "UAV, GNSS, photogrammetry, and thematic mapping for urban planning applications.",
     "location": "Cimahi, West Java, Indonesia",
     "year": "2023–2024",
-    "image": "assets/images/mbkm-cimahi.webp",
+   "images": [
+  "assets/images/projects/mbkm-1.jpeg",
+  "assets/images/projects/mbkm-2.jpeg"
+],
     "overview": "A five-month collaborative programme with BPN Cimahi and PUPR Cimahi, involving a 12-member team. The work supported the preparation of high-resolution geospatial information and thematic layers for urban planning applications.",
     "scope": [
       "Five-month programme.",
