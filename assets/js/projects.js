@@ -34,7 +34,6 @@ window.PORTFOLIO_PROJECTS = [
       "Raster DTM for the North Jakarta coastal corridor.",
       "LoD2 3D building models for four priority areas."
     ],
-    "note": "Roof type selection was automated in ArcGIS and followed by manual quality control. The workflow should not be described as manual roof geometry construction from scratch."
   },
   {
     "id": "rspi-indonesia",
@@ -74,8 +73,7 @@ window.PORTFOLIO_PROJECTS = [
     "outputs": [
       "Nationwide Relative Spatial Poverty Index map and supporting indicator layers."
     ],
-    "note": "This is a relative spatial poverty assessment using geospatial proxies, not a direct measurement of household income or absolute poverty. Confirm the final built-up-index calculation and exact weights against project documentation before publication."
-  },
+     },
   {
     "id": "natural-hazards",
     "category": "Professional Project",
@@ -107,7 +105,6 @@ window.PORTFOLIO_PROJECTS = [
     "outputs": [
       "Thematic hazard maps. Candidate themes include earthquake, volcanic eruption, landslide, tsunami, liquefaction, ground amplification, fluvial flood, drought, and forest fire."
     ],
-    "note": "Not every hazard dataset was independently modelled. Some source rasters were already prepared; the described work is strongest around spatial preparation, clipping, symbology, and layout. Confirm the final included themes before publication."
   },
   {
     "id": "historical-flood",
@@ -178,7 +175,6 @@ window.PORTFOLIO_PROJECTS = [
     "outputs": [
       "Maps of potential mining areas and supporting index visualizations."
     ],
-    "note": "Use “potential illegal mining areas” or “suspected mining areas”. This workflow was not fully automated and does not constitute formal legal verification."
   },
   {
     "id": "illegal-palm",
@@ -216,7 +212,6 @@ window.PORTFOLIO_PROJECTS = [
     "outputs": [
       "Three mapped classes: potentially illegal plantation areas; legal plantation areas; and legal plantations extending into forest areas."
     ],
-    "note": "These are project classification categories, not a legal determination. Actual legality depends on permit, concession, and applicable legal status. Confirm the concession dataset source before publishing."
   },
   {
     "id": "capstone-north-jakarta",
@@ -258,7 +253,6 @@ window.PORTFOLIO_PROJECTS = [
       "Flood exposure and scenario comparison.",
       "Interactive dashboard for spatial exploration."
     ],
-    "note": "Numerical loss estimates and flood-depth differences should be added only after checking the final report and scenario assumptions."
   },
   {
     "id": "mbkm-cimahi",
@@ -301,6 +295,5 @@ window.PORTFOLIO_PROJECTS = [
       "High-resolution geospatial products and thematic maps.",
       "Validated thematic layers integrated into the CimahiNgahiji WebGIS."
     ],
-    "note": "Present this as a collaborative academic programme, not as an individual delivery of the entire city mapping workflow."
   }
 ];
