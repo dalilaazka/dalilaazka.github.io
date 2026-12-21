@@ -39,27 +39,109 @@ function imageOrPlaceholder(path,label,cls=""){
  return `<div class="${cls}">${path?`<img src="${path}" alt="${label}" onerror="this.remove()">`:""}<div class="visual-placeholder"><div class="visual-label">${label}</div></div></div>`;
 }
 function projectCard(p){
- return `<article class="project-card"><a href="project.html?id=${encodeURIComponent(p.id)}">
- <div class="card-image">${p.image?`<img src="${p.image}" alt="${p.title}" onerror="this.style.display='none'">`:""}<div class="visual-placeholder"><div class="visual-label">${p.category}</div></div></div>
- <div class="card-body"><div class="card-meta">${p.category}</div><h3>${p.title}</h3><p>${p.short}</p><span class="text-link">View project →</span></div>
- </a></article>`;
+  const images = p.images || (p.image ? [p.image] : []);
+  const thumbnail = images[0];
+
+  return `
+    <article class="project-card">
+      <a href="project.html?id=${encodeURIComponent(p.id)}">
+        <div class="card-image">
+          ${thumbnail
+            ? `<img src="${thumbnail}" alt="${p.title}" onerror="this.style.display='none'">`
+            : ""
+          }
+          <div class="visual-placeholder">
+            <div class="visual-label">${p.category}</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="card-meta">${p.category}</div>
+          <h3>${p.title}</h3>
+          <p>${p.short}</p>
+          <span class="text-link">View project →</span>
+        </div>
+      </a>
+    </article>
+  `;
 }
 function list(items){return `<ul>${(items||[]).map(x=>`<li>${x}</li>`).join("")}</ul>`;}
 
 function renderProjectDetail(root){
- const id=new URLSearchParams(window.location.search).get("id");
- const p=(window.PORTFOLIO_PROJECTS||[]).find(x=>x.id===id);
- if(!p){root.innerHTML='<section class="section"><div class="container empty-state">Project not found. <a class="text-link" href="projects.html">Return to Projects →</a></div></section>';return;}
- const arr=(title,items)=>`<h2>${title}</h2>${list(items)}`;
- root.innerHTML=`<section class="project-detail-hero"><div class="container">
- <div class="eyebrow">${p.category}</div><h1>${p.title}</h1><p class="lead">${p.short}</p>
- <div class="pill-row"><span class="pill">${p.location}</span><span class="pill">${p.year}</span></div>
- <div class="detail-visual">${p.image?`<img src="${p.image}" alt="${p.title}" onerror="this.style.display='none'">`:''}<div class="visual-placeholder"><div class="visual-label">Add selected project image</div></div></div>
- <div class="detail-layout"><article class="detail-main">
- <h2>Project Overview</h2><p>${p.overview}</p>
- ${arr("Scope",p.scope)}${arr("Data",p.data)}${arr("Methodology",p.method)}${arr("Tools & Technologies",p.tools)}${arr("Outputs",p.outputs)}
- ${p.note?`<div class="notice"><b>Note:</b> ${p.note}</div>`:""}
- <p><a class="text-link" href="projects.html">← Back to all projects</a></p>
- </article><aside class="detail-side"><div class="side-label">Project information</div><h3>${p.title}</h3><p>${p.category}</p><p><b>Location</b><br>${p.location}</p><p><b>Period</b><br>${p.year}</p></aside></div>
- </div></section>`;
+  const id = new URLSearchParams(window.location.search).get("id");
+  const p = (window.PORTFOLIO_PROJECTS || []).find(x => x.id === id);
+
+  if(!p){
+    root.innerHTML = `
+      <section class="section">
+        <div class="container empty-state">
+          Project not found.
+          <a class="text-link" href="projects.html">Return to Projects →</a>
+        </div>
+      </section>`;
+    return;
+  }
+
+  const arr = (title, items) =>
+    `<h2>${title}</h2>${list(items)}`;
+
+  const images = p.images || (p.image ? [p.image] : []);
+
+  const gallery = images.slice(0, 2).map((src, i) => `
+    <figure class="detail-gallery-item">
+      <img src="${src}"
+           alt="${p.title} - Image ${i + 1}"
+           onerror="this.closest('figure').style.display='none'">
+    </figure>
+  `).join("");
+
+  root.innerHTML = `
+    <section class="project-detail-hero">
+      <div class="container">
+        <div class="eyebrow">${p.category}</div>
+        <h1>${p.title}</h1>
+        <p class="lead">${p.short}</p>
+
+        <div class="pill-row">
+          <span class="pill">${p.location}</span>
+          <span class="pill">${p.year}</span>
+        </div>
+
+        <div class="detail-gallery">
+          ${gallery}
+        </div>
+
+        <div class="detail-layout">
+          <article class="detail-main">
+            <h2>Project Overview</h2>
+            <p>${p.overview}</p>
+
+            ${arr("Scope", p.scope)}
+            ${arr("Data", p.data)}
+            ${arr("Methodology", p.method)}
+            ${arr("Tools & Technologies", p.tools)}
+            ${arr("Outputs", p.outputs)}
+
+            ${p.note
+              ? `<div class="notice"><b>Note:</b> ${p.note}</div>`
+              : ""
+            }
+
+            <p>
+              <a class="text-link" href="projects.html">
+                ← Back to all projects
+              </a>
+            </p>
+          </article>
+
+          <aside class="detail-side">
+            <div class="side-label">Project information</div>
+            <h3>${p.title}</h3>
+            <p>${p.category}</p>
+            <p><b>Location</b><br>${p.location}</p>
+            <p><b>Period</b><br>${p.year}</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  `;
 }
