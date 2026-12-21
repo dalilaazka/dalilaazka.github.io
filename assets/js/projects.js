@@ -7,8 +7,8 @@ window.PORTFOLIO_PROJECTS = [
     "location": "North Jakarta, Indonesia",
     "year": "2024–2025",
     "images": [
-  "assets/images/project-lidar.webp",
-  "assets/images/DTM_Pesisir_Jakut.jpg"
+  "assets/images/projects/lidar-01.jpeg",
+  "assets/images/projects/lidar-02.jpg"
 ],
     "overview": "Processed LiDAR point-cloud data to generate a coastal Digital Terrain Model (DTM) and LoD2 3D building models for selected priority areas. The work supports detailed representation of terrain and built-up structures in a low-lying coastal environment.",
     "scope": [
@@ -84,8 +84,8 @@ window.PORTFOLIO_PROJECTS = [
     "location": "Indonesia",
     "year": "2024–2025",
    "images": [
-  "assets/images/projects/hazard-01.jpg",
-  "assets/images/projects/hazard-02.jpg"
+  "assets/images/projects/hazard-01.png",
+  "assets/images/projects/hazard-02.png"
 ],
     "overview": "Prepared and visualized thematic datasets representing natural hazard conditions across Indonesia. The work brings multiple hazard layers into a consistent mapping presentation for geographic comparison and communication.",
     "scope": [
