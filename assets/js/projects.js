@@ -28,10 +28,12 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "tools": [
       "ArcGIS Pro",
+      "Global Mapper",
       "LiDAR point-cloud processing"
     ],
     "outputs": [
       "Raster DTM for the North Jakarta coastal corridor.",
+      "LoD1 3D building models for the North Jakarta coastal corridor.",
       "LoD2 3D building models for four priority areas."
     ],
   },
