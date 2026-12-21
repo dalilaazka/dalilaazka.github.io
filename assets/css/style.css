@@ -149,3 +149,58 @@ h3{font-size:1.25rem;letter-spacing:-.025em}
     gap: 16px;
   }
 }
+
+/* Home hero alignment refinement */
+.hero {
+  overflow: hidden;
+}
+
+.hero .container {
+  width: min(1100px, calc(100% - 48px));
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-grid > div:first-child {
+  min-width: 0;
+  max-width: 560px;
+}
+
+.hero h1 {
+  max-width: 650px;
+  line-height: 1.08;
+  overflow-wrap: break-word;
+}
+
+.hero .lead {
+  max-width: 540px;
+  line-height: 1.8;
+}
+
+.hero-visual {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 800px) {
+  .hero .container {
+    width: calc(100% - 40px);
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
