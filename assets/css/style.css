@@ -188,7 +188,22 @@ h3{font-size:1.25rem;letter-spacing:-.025em}
 
 .hero-visual {
   width: 100%;
-  min-height: 420px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-visual .visual-placeholder {
+  z-index: 1;
 }
 
 @media (max-width: 800px) {
