@@ -131,11 +131,6 @@ function renderProjectDetail(root){
             ${arr("Tools & Technologies", p.tools)}
             ${arr("Outputs", p.outputs)}
 
-            ${p.note
-              ? `<div class="notice"><b>Note:</b> ${p.note}</div>`
-              : ""
-            }
-
             <p>
               <a class="text-link" href="projects.html">
                 ← Back to all projects
