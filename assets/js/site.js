@@ -38,7 +38,8 @@ function layout(active,content){
 function imageOrPlaceholder(path,label,cls=""){
  return `<div class="${cls}">${path?`<img src="${path}" alt="${label}" onerror="this.remove()">`:""}<div class="visual-placeholder"><div class="visual-label">${label}</div></div></div>`;
 }
-function projectCard(p){
+
+function projectCard(p) {
   const images = p.images || (p.image ? [p.image] : []);
   const thumbnail = images[0];
 
@@ -46,14 +47,22 @@ function projectCard(p){
     <article class="project-card">
       <a href="project.html?id=${encodeURIComponent(p.id)}">
         <div class="card-image">
-          ${thumbnail
-            ? `<img src="${thumbnail}" alt="${p.title}" onerror="this.style.display='none'">`
-            : ""
+          ${
+            thumbnail
+              ? `<img
+                  src="${thumbnail}"
+                  alt="${p.title}"
+                  onload="this.nextElementSibling.style.display='none'"
+                  onerror="this.style.display='none'"
+                >`
+              : ""
           }
+
           <div class="visual-placeholder">
             <div class="visual-label">${p.category}</div>
           </div>
         </div>
+
         <div class="card-body">
           <div class="card-meta">${p.category}</div>
           <h3>${p.title}</h3>
@@ -64,6 +73,7 @@ function projectCard(p){
     </article>
   `;
 }
+
 function list(items){return `<ul>${(items||[]).map(x=>`<li>${x}</li>`).join("")}</ul>`;}
 
 function renderProjectDetail(root){
